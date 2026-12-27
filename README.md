@@ -22,12 +22,12 @@ Click a picture to try it in your browser, or a name to see the code.
     <td width="50%" valign="top"><a href="https://ahmet-talha-kavakli.github.io/recordillo/"><img src="pictures/recordillo.png" alt="A recorded slide with the speaker's camera in a circle" width="100%"></a><br><b><a href="https://github.com/Ahmet-Talha-Kavakli/recordillo">Recordillo</a></b><br>Record your screen and your face. Nothing is uploaded.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://ahmet-talha-kavakli.github.io/teamtotter/"><img src="pictures/teamtotter.png" alt="Two teams on a seesaw" width="100%"></a><br><b><a href="https://github.com/Ahmet-Talha-Kavakli/teamtotter">Teamtotter</a></b><br>Splits a group of friends into two even teams, and learns from the results.</td>
+    <td width="50%" valign="top"><a href="https://ahmet-talha-kavakli.github.io/hootpane/"><img src="pictures/hootpane.png" alt="Lit windows of a house at dusk, with an owl on each" width="100%"></a><br><b><a href="https://github.com/Ahmet-Talha-Kavakli/hootpane">Hootpane</a></b><br>An owl that watches web pages and shows you exactly what changed.</td>
     <td width="50%" valign="top"><a href="https://ahmet-talha-kavakli.github.io/knockwren/"><img src="pictures/knockwren.png" alt="A wren knocks on a blue door" width="100%"></a><br><b><a href="https://github.com/Ahmet-Talha-Kavakli/knockwren">Knockwren</a></b><br>An API client on your own computer. Your requests are plain files.</td>
   </tr>
 </table>
 
-There is more: **[Trotlings](https://github.com/Ahmet-Talha-Kavakli/trotlings)**, small pets that follow you around a Minecraft server, **[Everbrew](https://github.com/Ahmet-Talha-Kavakli/everbrew)**, an alchemy game with 288 elements to discover, **[Ghost Captcha](https://github.com/Ahmet-Talha-Kavakli/ghost-captcha)**, whose letters exist only while they move, **[Pixel Canvas](https://github.com/Ahmet-Talha-Kavakli/pixel-canvas)**, one board that everyone paints together, and **[Falname](https://github.com/Ahmet-Talha-Kavakli/falname)**, Turkish coffee reading for iPhone.
+There is more: **[Teamtotter](https://github.com/Ahmet-Talha-Kavakli/teamtotter)**, which splits friends into two even teams, **[Trotlings](https://github.com/Ahmet-Talha-Kavakli/trotlings)**, small pets that follow you around a Minecraft server, **[Everbrew](https://github.com/Ahmet-Talha-Kavakli/everbrew)**, an alchemy game with 288 elements to discover, **[Ghost Captcha](https://github.com/Ahmet-Talha-Kavakli/ghost-captcha)**, whose letters exist only while they move, **[Pixel Canvas](https://github.com/Ahmet-Talha-Kavakli/pixel-canvas)**, one board that everyone paints together, and **[Falname](https://github.com/Ahmet-Talha-Kavakli/falname)**, Turkish coffee reading for iPhone.
 
 ### Say hello
 
